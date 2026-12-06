@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-06 07:41 UTC**.
+> Last updated **2026-12-06 20:37 UTC**.
 
-10,540 channels with a working stream, out of 31,258 indexed. 13,409 streams responded on the last scan.
+10,540 channels with a working stream, out of 31,258 indexed. 13,448 streams responded on the last scan.
 
 ## Main playlists
 
