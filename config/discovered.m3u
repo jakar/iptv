@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="12tvAlicante.es" tvg-name="12tv" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.92",12tv
+https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
+#EXTINF:-1 tvg-id="28KanalaTolosa.es" tvg-name="28 kanala" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.95",28 kanala
+https://streaming.28kanala.eus/hls/z.m3u8
+#EXTINF:-1 tvg-id="45TV.us" tvg-name="Canal 45" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Canal 45
+https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC WBRZ-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC WBRZ-TV
 https://d2a6g6zgxepbwi.cloudfront.net/wbrz-edge/weather.stream_360p/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC KITV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC KITV
@@ -25,6 +31,8 @@ https://amg01438-amg01438c38-vizio-us-10917.playouts.now.amagi.tv/playlist.m3u8
 https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC KXXV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC KXXV
 https://amg01438-amg01438c28-vizio-us-10893.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AhoraTV.do" tvg-name="Ahora TV (Spain)" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.94",Ahora TV (Spain)
+https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa" tvg-name="Al Jazeera English HD" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Al Jazeera English HD
 http://stream.mcquack.net/131/index.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV Portuguese" group-title="Brazil" nexus-source="iptv-org-index" nexus-confidence="0.98",Angel TV Portuguese
@@ -41,6 +49,8 @@ https://janya-digimix.akamaized.net/vglive-sk-351398/spanish/ngrp:angelspanish_a
 https://janya-digimix.akamaized.net/vglive-sk-703035/indochina/ngrp:angelindochina_all/playlist.m3u8
 #EXTINF:-1 tvg-id="AngelTV.in" tvg-name="Angel TV FarEast" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Angel TV FarEast
 https://janya-digimix.akamaized.net/vglive-sk-438760/fareast/ngrp:angelfareast_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ArabiTVYecla.es" tvg-name="Arabi TV" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Arabi TV
+https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 #EXTINF:-1 tvg-id="AXNLatinAmerica.us" tvg-name="AXN Latin America South" group-title="Argentina" nexus-source="iptv-org-index" nexus-confidence="0.98",AXN Latin America South
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 tvg-id="AzMundo.mx" tvg-name="Telemundo WKAQ-TV" group-title="Puerto Rico" nexus-source="iptv-org-index" nexus-confidence="0.93",Telemundo WKAQ-TV
@@ -61,12 +71,18 @@ https://bloomberg.com/media-manifest/streams/politics.m3u8
 https://bloomberg.com/media-manifest/streams/eu.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV EMEA Live Event" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Bloomberg TV EMEA Live Event
 https://bloomberg.com/media-manifest/streams/eu-event.m3u8
+#EXTINF:-1 tvg-id="CadenaEliteGranada.es" tvg-name="Cadena Elite" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Cadena Elite
+https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 tvg-id="Canal10Goya.ar" tvg-name="Canal 10 Goya" group-title="Argentina" nexus-source="iptv-org-index" nexus-confidence="0.98",Canal 10 Goya
 https://tv.streamcasthd.com:3637/live/canal10goyalive.m3u8
 #EXTINF:-1 tvg-id="Canal20VillaMaria.ar" tvg-name="Canal 20 Villa Maria" group-title="Argentina" nexus-source="iptv-org-index" nexus-confidence="0.98",Canal 20 Villa Maria
 https://stmvideo3.livecastv.com/canal20/canal20/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3Arroyito.ar" tvg-name="Canal 3 Arroyito" group-title="Argentina" nexus-source="iptv-org-index" nexus-confidence="0.98",Canal 3 Arroyito
 https://envivo.cespalarroyito.coop/live/Canal3Arroyito.m3u8
+#EXTINF:-1 tvg-id="Canal56.do" tvg-name="Canal 56" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Canal 56
+https://videos.canal56.com/directe/stream/index.m3u8
+#EXTINF:-1 tvg-id="CanalCostaHuelva.es" tvg-name="CanalCosta" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.96",CanalCosta
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS WDEF-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS WDEF-TV
 https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8
 #EXTINF:-1 tvg-id="CBS.us" tvg-name="CBS WTVR-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",CBS WTVR-TV
@@ -99,6 +115,8 @@ http://92.180.26.103:80/stream/28/index.m3u8
 http://45.166.93.156:9999/play/a0f3/index.m3u8
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmerica.ar" tvg-name="Disney Channel Latin America North" group-title="Mexico" nexus-source="iptv-org-index" nexus-confidence="0.98",Disney Channel Latin America North
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
+#EXTINF:-1 tvg-id="EsTuTeleMadrid.es" tvg-name="EsTuTele" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.95",EsTuTele
+https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr" tvg-name="Eurosport 1 Romania" group-title="Romania" nexus-source="iptv-org-index" nexus-confidence="0.98",Eurosport 1 Romania
 http://89.44.231.73:7000/eurosport
 #EXTINF:-1 tvg-id="Eurosport1.fr" tvg-name="Eurosport 1 Portugal" group-title="Portugal" nexus-source="iptv-org-index" nexus-confidence="0.98",Eurosport 1 Portugal
@@ -169,6 +187,14 @@ https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24 Spanish" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.98",France 24 Spanish
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:-1 tvg-id="ImamHusseinTV1.ir" tvg-name="Imam Hussein TV 1" group-title="Iraq" nexus-source="iptv-org-index" nexus-confidence="0.97",Imam Hussein TV 1
+http://fa.imamhossaintv.com/live/ih1.m3u8
+#EXTINF:-1 tvg-id="ImasTVCiudadReal.es" tvg-name="Imas TV" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Imas TV
+https://secure3.todostreaming.es/live/imastv-livestream.m3u8
+#EXTINF:-1 tvg-id="IntercomarcalTVAlicante.es" tvg-name="Intercomarcal TV" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.95",Intercomarcal TV
+https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
+#EXTINF:-1 tvg-id="LancelotTVLanzarote.es" tvg-name="Lancelot TV" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.94",Lancelot TV
+https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
 #EXTINF:-1 tvg-id="LaTele.ch" tvg-name="Teletica 7" group-title="Costa Rica" nexus-source="iptv-org-index" nexus-confidence="0.93",Teletica 7
 http://181.119.177.253:8000/play/a0da
 #EXTINF:-1 tvg-id="LaTremendaTV.pe" tvg-name="La Tremenda TV" group-title="Peru" nexus-source="iptv-org-index" nexus-confidence="0.98",La Tremenda TV
@@ -217,6 +243,8 @@ https://amg01438-amg01438c26-vizio-us-10902.playouts.now.amagi.tv/playlist.m3u8
 https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us" tvg-name="NBC WPTV-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",NBC WPTV-TV
 https://amg01438-amg01438c2-vizio-us-10862.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NoroesteTV.es" tvg-name="Costa Noroeste TV" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.95",Costa Noroeste TV
+https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 tvg-id="Nosey.us" tvg-name="Nosey UK" group-title="United Kingdom" nexus-source="iptv-org-index" nexus-confidence="0.98",Nosey UK
 https://jmp2.uk/plu-5dc2ba1a9c91420009db4858.m3u8
 #EXTINF:-1 tvg-id="NRK1.no" tvg-name="NRK1" group-title="Norway" nexus-source="iptv-org-index" nexus-confidence="0.98",NRK1
@@ -227,6 +255,24 @@ http://31.148.5.241/kanal_4/index.m3u8
 https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS WJXT" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",PBS WJXT
 https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec" tvg-name="America Estereo Guayaquil" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",America Estereo Guayaquil
+https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoIbarra.ec" tvg-name="America Estereo Ibarra" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",America Estereo Ibarra
+https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoQuito.ec" tvg-name="America Estereo Quito" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",America Estereo Quito
+https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAmericaEstereoTulcan.ec" tvg-name="America Estereo Tulcan" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",America Estereo Tulcan
+https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioAntenaUnoCuenca.ec" tvg-name="Antena Uno Radiovideo" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",Antena Uno Radiovideo
+https://tvdatta.com:3578/live/antenaunolive.m3u8
+#EXTINF:-1 tvg-id="RadioBonita1067FMLaMana.ec" tvg-name="Radio Bonita 106.7" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",Radio Bonita 106.7
+https://cloudvideo.servers10.com:8081/8154/index.m3u8
+#EXTINF:-1 tvg-id="RadioFantastica989FMTulcan.ec" tvg-name="Radio Fantastica 98.9 FM" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",Radio Fantastica 98.9 FM
+http://190.107.232.9:8082/livestream/stream.m3u8
+#EXTINF:-1 tvg-id="RadioFMMundoQuito.ec" tvg-name="FM Mundo" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",FM Mundo
+https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec" tvg-name="La Nueva Radio TV 97.7" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",La Nueva Radio TV 97.7
+https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3 Trentino-Alto Adige Trento" group-title="Italy" nexus-source="iptv-org-index" nexus-confidence="0.98",Rai 3 Trentino-Alto Adige Trento
 https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV US" group-title="Canada" nexus-source="iptv-org-index" nexus-confidence="0.98",Red Bull TV US
@@ -257,8 +303,16 @@ https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
 http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="RussiaK.ru" tvg-name="Russia-K" group-title="Russia" nexus-source="iptv-org-index" nexus-confidence="0.98",Russia-K
 http://31.148.5.241/kanal_6/index.m3u8
+#EXTINF:-1 tvg-id="SalTelevisionCadiz.es" tvg-name="Sal Television" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Sal Television
+https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SportExtra.ro" tvg-name="Sport Extra HD" group-title="Romania" nexus-source="iptv-org-index" nexus-confidence="0.98",Sport Extra HD
 http://92.180.26.103:80/stream/93/index.m3u8
+#EXTINF:-1 tvg-id="Tac12CampdeTarragona.es" tvg-name="Tac12" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.91",Tac12
+https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="Tele7.cd" tvg-name="Tele 7" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Tele 7
+https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
+#EXTINF:-1 tvg-id="TelevisionArandadeDuero.es" tvg-name="Television Aranda" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Television Aranda
+https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us" tvg-name="The Pet Collective Sweden" group-title="Sweden" nexus-source="iptv-org-index" nexus-confidence="0.98",The Pet Collective Sweden
 https://the-pet-collective-international-se.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us" tvg-name="The Pet Collective UK" group-title="United Kingdom" nexus-source="iptv-org-index" nexus-confidence="0.98",The Pet Collective UK
@@ -269,6 +323,8 @@ https://the-pet-collective-international-dk.samsung.wurl.tv/playlist.m3u8
 https://timelesstv1.b-cdn.net/hls/TimelessTV.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl" tvg-name="TNT Sports Premium HD" group-title="Chile" nexus-source="iptv-org-index" nexus-confidence="0.98",TNT Sports Premium HD
 http://205.235.6.29:8000/play/a104/index.m3u8
+#EXTINF:-1 tvg-id="TorrevisionAlhaurindelaTorre.es" tvg-name="Torrevision" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Torrevision
+https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban HD" group-title="France" nexus-source="iptv-org-index" nexus-confidence="0.98",Trace Urban HD
 https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceUrban.fr" tvg-name="Trace Urban Caribbean And Indian Ocean" group-title="International" nexus-source="iptv-org-index" nexus-confidence="0.98",Trace Urban Caribbean And Indian Ocean
@@ -325,6 +381,8 @@ https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
+#EXTINF:-1 tvg-id="VOTVVallesOriental.es" tvg-name="VOTV" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.91",VOTV
+https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR Fernsehen Siegen" group-title="Germany" nexus-source="iptv-org-index" nexus-confidence="0.98",WDR Fernsehen Siegen
 https://wdrlokalzeit.akamaized.net/hls/live/2018020-b/wdrlz_siegen/master.m3u8
 #EXTINF:-1 tvg-id="WDRFernsehen.de" tvg-name="WDR Fernsehen Wuppertal" group-title="Germany" nexus-source="iptv-org-index" nexus-confidence="0.98",WDR Fernsehen Wuppertal
