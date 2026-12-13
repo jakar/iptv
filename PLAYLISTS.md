@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-13 04:33 UTC**.
+> Last updated **2026-12-13 21:46 UTC**.
 
-10,444 channels with a working stream, out of 31,375 indexed. 13,374 streams responded on the last scan.
+10,444 channels with a working stream, out of 31,382 indexed. 13,464 streams responded on the last scan.
 
 ## Main playlists
 
@@ -231,7 +231,7 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,616 | 2,616 | `https://jakar.github.io/iptv/playlists/category/general.m3u` |
+| General | 2,626 | 2,626 | `https://jakar.github.io/iptv/playlists/category/general.m3u` |
 | News | 1,036 | 1,036 | `https://jakar.github.io/iptv/playlists/category/news.m3u` |
 | Entertainment | 817 | 817 | `https://jakar.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 793 | 793 | `https://jakar.github.io/iptv/playlists/category/religious.m3u` |
@@ -272,8 +272,8 @@ One playlist per broadcast language.
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,542 | 2,542 | `https://jakar.github.io/iptv/playlists/language/eng.m3u` |
-| Spanish | 2,413 | 2,413 | `https://jakar.github.io/iptv/playlists/language/spa.m3u` |
+| English | 2,541 | 2,541 | `https://jakar.github.io/iptv/playlists/language/eng.m3u` |
+| Spanish | 2,414 | 2,414 | `https://jakar.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 549 | 549 | `https://jakar.github.io/iptv/playlists/language/rus.m3u` |
 | French | 500 | 500 | `https://jakar.github.io/iptv/playlists/language/fra.m3u` |
 | Portuguese | 492 | 492 | `https://jakar.github.io/iptv/playlists/language/por.m3u` |
