@@ -5,6 +5,8 @@ https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
 https://streaming.28kanala.eus/hls/z.m3u8
 #EXTINF:-1 tvg-id="45TV.us" tvg-name="Canal 45" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.97",Canal 45
 https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
+#EXTINF:-1 tvg-id="7TV.es" tvg-name="7TV Sierra" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.98",7TV Sierra
+https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC WBRZ-TV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC WBRZ-TV
 https://d2a6g6zgxepbwi.cloudfront.net/wbrz-edge/weather.stream_360p/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us" tvg-name="ABC KITV" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",ABC KITV
