@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-18 12:53 UTC**.
+> Last updated **2026-12-18 22:04 UTC**.
 
-10,544 channels with a working stream, out of 31,500 indexed. 13,556 streams responded on the last scan.
+10,544 channels with a working stream, out of 31,525 indexed. 12,152 streams responded on the last scan.
 
 ## Main playlists
 
@@ -232,16 +232,16 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,624 | 2,624 | `https://jakar.github.io/iptv/playlists/category/general.m3u` |
+| General | 2,625 | 2,625 | `https://jakar.github.io/iptv/playlists/category/general.m3u` |
 | News | 1,046 | 1,046 | `https://jakar.github.io/iptv/playlists/category/news.m3u` |
-| Entertainment | 830 | 830 | `https://jakar.github.io/iptv/playlists/category/entertainment.m3u` |
+| Entertainment | 835 | 835 | `https://jakar.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 795 | 795 | `https://jakar.github.io/iptv/playlists/category/religious.m3u` |
 | Music | 762 | 762 | `https://jakar.github.io/iptv/playlists/category/music.m3u` |
-| Movies | 651 | 651 | `https://jakar.github.io/iptv/playlists/category/movies.m3u` |
+| Movies | 647 | 647 | `https://jakar.github.io/iptv/playlists/category/movies.m3u` |
 | Sports | 469 | 469 | `https://jakar.github.io/iptv/playlists/category/sports.m3u` |
-| Kids | 394 | 394 | `https://jakar.github.io/iptv/playlists/category/kids.m3u` |
-| Series | 387 | 387 | `https://jakar.github.io/iptv/playlists/category/series.m3u` |
-| Documentary | 209 | 209 | `https://jakar.github.io/iptv/playlists/category/documentary.m3u` |
+| Kids | 395 | 395 | `https://jakar.github.io/iptv/playlists/category/kids.m3u` |
+| Series | 388 | 388 | `https://jakar.github.io/iptv/playlists/category/series.m3u` |
+| Documentary | 210 | 210 | `https://jakar.github.io/iptv/playlists/category/documentary.m3u` |
 | Education | 195 | 195 | `https://jakar.github.io/iptv/playlists/category/education.m3u` |
 | Culture | 193 | 193 | `https://jakar.github.io/iptv/playlists/category/culture.m3u` |
 | Legislative | 177 | 177 | `https://jakar.github.io/iptv/playlists/category/legislative.m3u` |
