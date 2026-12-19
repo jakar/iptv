@@ -65,6 +65,8 @@ https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
 https://nbculocallive.akamaized.net/hls/live/2037098/sandiego/stream1/master.m3u8
 #EXTINF:-1 tvg-id="BBCEarth.uk" tvg-name="BBC Earth Hungary" group-title="Hungary" nexus-source="iptv-org-index" nexus-confidence="0.98",BBC Earth Hungary
 http://88.212.7.14/live/bbce_hun/index.m3u8
+#EXTINF:-1 tvg-id="BBCNews.uk" tvg-name="BBC News UK HD" group-title="United Kingdom" nexus-source="iptv-org-index" nexus-confidence="0.98",BBC News UK HD
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV Australia" group-title="Australia" nexus-source="iptv-org-index" nexus-confidence="0.98",Bloomberg TV Australia
 https://bloomberg.com/media-manifest/streams/aus.m3u8
 #EXTINF:-1 tvg-id="BloombergTV.us" tvg-name="Bloomberg TV Politics Live Event" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",Bloomberg TV Politics Live Event
@@ -257,6 +259,8 @@ http://31.148.5.241/kanal_4/index.m3u8
 https://ontv4u-orka.b-cdn.net/ONTV4U-ORKA/index.m3u8
 #EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS WJXT" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",PBS WJXT
 https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
+#EXTINF:-1 tvg-id="PBS.us" tvg-name="PBS KCET" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",PBS KCET
+https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaEstereoGuayaquil.ec" tvg-name="America Estereo Guayaquil" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",America Estereo Guayaquil
 https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioAmericaEstereoIbarra.ec" tvg-name="America Estereo Ibarra" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",America Estereo Ibarra
@@ -277,6 +281,8 @@ https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3 Trentino-Alto Adige Trento" group-title="Italy" nexus-source="iptv-org-index" nexus-confidence="0.98",Rai 3 Trentino-Alto Adige Trento
 https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
+#EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3 Trentino-Alto Adige Bolzano" group-title="Italy" nexus-source="iptv-org-index" nexus-confidence="0.98",Rai 3 Trentino-Alto Adige Bolzano
+https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV US" group-title="Canada" nexus-source="iptv-org-index" nexus-confidence="0.98",Red Bull TV US
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-name="Red Bull TV UK" group-title="United Kingdom" nexus-source="iptv-org-index" nexus-confidence="0.98",Red Bull TV UK
@@ -383,6 +389,8 @@ https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
 #EXTINF:-1 tvg-id="TVRI.id" tvg-name="TVRI West Java" group-title="Indonesia" nexus-source="iptv-org-index" nexus-confidence="0.98",TVRI West Java
 https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
+#EXTINF:-1 tvg-id="VH010RobotMusicTelevision.us" tvg-name="VH010" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.93",VH010
+https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="VH1.us" tvg-name="VH1" group-title="United States" nexus-source="iptv-org-index" nexus-confidence="0.98",VH1
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:-1 tvg-id="VOTVVallesOriental.es" tvg-name="VOTV" group-title="Spain" nexus-source="iptv-org-index" nexus-confidence="0.91",VOTV
