@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-21 05:47 UTC**.
+> Last updated **2026-12-21 15:34 UTC**.
 
-10,575 channels with a working stream, out of 31,563 indexed. 13,435 streams responded on the last scan.
+10,576 channels with a working stream, out of 31,563 indexed. 13,484 streams responded on the last scan.
 
 ## Main playlists
 
@@ -38,7 +38,7 @@ One playlist per country, best stream per channel.
 
 | Country | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| 🇺🇸 United States | 1,698 | 1,698 | `https://jakar.github.io/iptv/playlists/country/us.m3u` |
+| 🇺🇸 United States | 1,699 | 1,699 | `https://jakar.github.io/iptv/playlists/country/us.m3u` |
 | 🇮🇳 India | 782 | 782 | `https://jakar.github.io/iptv/playlists/country/in.m3u` |
 | 🇷🇺 Russia | 446 | 446 | `https://jakar.github.io/iptv/playlists/country/ru.m3u` |
 | 🇩🇪 Germany | 360 | 360 | `https://jakar.github.io/iptv/playlists/country/de.m3u` |
@@ -238,7 +238,7 @@ One playlist per category — news, sports, movies, music and so on.
 | Religious | 797 | 797 | `https://jakar.github.io/iptv/playlists/category/religious.m3u` |
 | Music | 755 | 755 | `https://jakar.github.io/iptv/playlists/category/music.m3u` |
 | Movies | 671 | 671 | `https://jakar.github.io/iptv/playlists/category/movies.m3u` |
-| Sports | 483 | 483 | `https://jakar.github.io/iptv/playlists/category/sports.m3u` |
+| Sports | 484 | 484 | `https://jakar.github.io/iptv/playlists/category/sports.m3u` |
 | Kids | 399 | 399 | `https://jakar.github.io/iptv/playlists/category/kids.m3u` |
 | Series | 386 | 386 | `https://jakar.github.io/iptv/playlists/category/series.m3u` |
 | Documentary | 212 | 212 | `https://jakar.github.io/iptv/playlists/category/documentary.m3u` |
@@ -273,7 +273,7 @@ One playlist per broadcast language.
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,579 | 2,579 | `https://jakar.github.io/iptv/playlists/language/eng.m3u` |
+| English | 2,580 | 2,580 | `https://jakar.github.io/iptv/playlists/language/eng.m3u` |
 | Spanish | 2,417 | 2,417 | `https://jakar.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 550 | 550 | `https://jakar.github.io/iptv/playlists/language/rus.m3u` |
 | French | 525 | 525 | `https://jakar.github.io/iptv/playlists/language/fra.m3u` |
