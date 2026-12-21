@@ -281,6 +281,8 @@ http://190.107.232.9:8082/livestream/stream.m3u8
 https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioLaNueva977FMTulcan.ec" tvg-name="La Nueva Radio TV 97.7" group-title="Ecuador" nexus-source="iptv-org-index" nexus-confidence="0.97",La Nueva Radio TV 97.7
 https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="RadioTicinoChannel.ch" tvg-name="Radio Ticino Channel" group-title="Italy" nexus-source="iptv-org-index" nexus-confidence="0.97",Radio Ticino Channel
+https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3 Trentino-Alto Adige Trento" group-title="Italy" nexus-source="iptv-org-index" nexus-confidence="0.98",Rai 3 Trentino-Alto Adige Trento
 https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8
 #EXTINF:-1 tvg-id="Rai3.it" tvg-name="Rai 3 Trentino-Alto Adige Bolzano" group-title="Italy" nexus-source="iptv-org-index" nexus-confidence="0.98",Rai 3 Trentino-Alto Adige Bolzano
