@@ -1,9 +1,9 @@
 # Playlists
 
 > Generated automatically — do not edit by hand.
-> Last updated **2026-12-26 06:00 UTC**.
+> Last updated **2026-12-26 13:15 UTC**.
 
-10,491 channels with a working stream, out of 31,574 indexed. 13,729 streams responded on the last scan.
+10,498 channels with a working stream, out of 31,574 indexed. 13,636 streams responded on the last scan.
 
 ## Main playlists
 
@@ -41,13 +41,13 @@ One playlist per country, best stream per channel.
 | 🇺🇸 United States | 1,700 | 1,700 | `https://jakar.github.io/iptv/playlists/country/us.m3u` |
 | 🇮🇳 India | 784 | 784 | `https://jakar.github.io/iptv/playlists/country/in.m3u` |
 | 🇷🇺 Russia | 423 | 423 | `https://jakar.github.io/iptv/playlists/country/ru.m3u` |
-| 🇩🇪 Germany | 356 | 356 | `https://jakar.github.io/iptv/playlists/country/de.m3u` |
+| 🇩🇪 Germany | 357 | 357 | `https://jakar.github.io/iptv/playlists/country/de.m3u` |
 | 🇮🇹 Italy | 316 | 316 | `https://jakar.github.io/iptv/playlists/country/it.m3u` |
 | 🇪🇸 Spain | 276 | 276 | `https://jakar.github.io/iptv/playlists/country/es.m3u` |
-| 🇧🇷 Brazil | 236 | 236 | `https://jakar.github.io/iptv/playlists/country/br.m3u` |
+| 🇧🇷 Brazil | 237 | 237 | `https://jakar.github.io/iptv/playlists/country/br.m3u` |
 | 🇩🇴 Dominican Republic | 235 | 235 | `https://jakar.github.io/iptv/playlists/country/do.m3u` |
 | 🇫🇷 France | 224 | 224 | `https://jakar.github.io/iptv/playlists/country/fr.m3u` |
-| 🇷🇴 Romania | 205 | 205 | `https://jakar.github.io/iptv/playlists/country/ro.m3u` |
+| 🇷🇴 Romania | 210 | 210 | `https://jakar.github.io/iptv/playlists/country/ro.m3u` |
 | 🇨🇱 Chile | 203 | 203 | `https://jakar.github.io/iptv/playlists/country/cl.m3u` |
 | 🇬🇧 United Kingdom | 200 | 200 | `https://jakar.github.io/iptv/playlists/country/uk.m3u` |
 | 🇦🇷 Argentina | 182 | 182 | `https://jakar.github.io/iptv/playlists/country/ar.m3u` |
@@ -55,8 +55,8 @@ One playlist per country, best stream per channel.
 | 🇲🇽 Mexico | 176 | 176 | `https://jakar.github.io/iptv/playlists/country/mx.m3u` |
 | 🇸🇪 Sweden | 175 | 175 | `https://jakar.github.io/iptv/playlists/country/se.m3u` |
 | 🇨🇳 China | 172 | 172 | `https://jakar.github.io/iptv/playlists/country/cn.m3u` |
-| 🇹🇷 Turkiye | 167 | 167 | `https://jakar.github.io/iptv/playlists/country/tr.m3u` |
-| 🇳🇱 Netherlands | 166 | 166 | `https://jakar.github.io/iptv/playlists/country/nl.m3u` |
+| 🇹🇷 Turkiye | 168 | 168 | `https://jakar.github.io/iptv/playlists/country/tr.m3u` |
+| 🇳🇱 Netherlands | 165 | 165 | `https://jakar.github.io/iptv/playlists/country/nl.m3u` |
 | 🇭🇺 Hungary | 152 | 152 | `https://jakar.github.io/iptv/playlists/country/hu.m3u` |
 | 🇺🇦 Ukraine | 136 | 136 | `https://jakar.github.io/iptv/playlists/country/ua.m3u` |
 | 🇨🇴 Colombia | 132 | 132 | `https://jakar.github.io/iptv/playlists/country/co.m3u` |
@@ -76,7 +76,7 @@ One playlist per country, best stream per channel.
 | 🇮🇱 Israel | 75 | 75 | `https://jakar.github.io/iptv/playlists/country/il.m3u` |
 | 🇰🇷 South Korea | 72 | 72 | `https://jakar.github.io/iptv/playlists/country/kr.m3u` |
 | 🇹🇭 Thailand | 69 | 69 | `https://jakar.github.io/iptv/playlists/country/th.m3u` |
-| 🇵🇾 Paraguay | 68 | 68 | `https://jakar.github.io/iptv/playlists/country/py.m3u` |
+| 🇵🇾 Paraguay | 67 | 67 | `https://jakar.github.io/iptv/playlists/country/py.m3u` |
 | 🇦🇪 United Arab Emirates | 67 | 67 | `https://jakar.github.io/iptv/playlists/country/ae.m3u` |
 | 🇨🇷 Costa Rica | 66 | 66 | `https://jakar.github.io/iptv/playlists/country/cr.m3u` |
 | 🇬🇹 Guatemala | 64 | 64 | `https://jakar.github.io/iptv/playlists/country/gt.m3u` |
@@ -90,9 +90,9 @@ One playlist per country, best stream per channel.
 | 🇰🇪 Kenya | 37 | 37 | `https://jakar.github.io/iptv/playlists/country/ke.m3u` |
 | 🇲🇳 Mongolia | 37 | 37 | `https://jakar.github.io/iptv/playlists/country/mn.m3u` |
 | 🇹🇼 Taiwan | 36 | 36 | `https://jakar.github.io/iptv/playlists/country/tw.m3u` |
+| 🇨🇭 Switzerland | 36 | 36 | `https://jakar.github.io/iptv/playlists/country/ch.m3u` |
 | 🇧🇪 Belgium | 35 | 35 | `https://jakar.github.io/iptv/playlists/country/be.m3u` |
 | 🇷🇸 Serbia | 35 | 35 | `https://jakar.github.io/iptv/playlists/country/rs.m3u` |
-| 🇨🇭 Switzerland | 34 | 34 | `https://jakar.github.io/iptv/playlists/country/ch.m3u` |
 | 🇸🇻 El Salvador | 33 | 33 | `https://jakar.github.io/iptv/playlists/country/sv.m3u` |
 | 🇱🇧 Lebanon | 31 | 31 | `https://jakar.github.io/iptv/playlists/country/lb.m3u` |
 | 🇪🇬 Egypt | 31 | 31 | `https://jakar.github.io/iptv/playlists/country/eg.m3u` |
@@ -121,8 +121,8 @@ One playlist per country, best stream per channel.
 | 🇨🇮 Ivory Coast | 18 | 18 | `https://jakar.github.io/iptv/playlists/country/ci.m3u` |
 | 🇨🇾 Cyprus | 18 | 18 | `https://jakar.github.io/iptv/playlists/country/cy.m3u` |
 | 🇨🇩 Democratic Republic of the Congo | 18 | 18 | `https://jakar.github.io/iptv/playlists/country/cd.m3u` |
-| 🇯🇵 Japan | 18 | 18 | `https://jakar.github.io/iptv/playlists/country/jp.m3u` |
 | 🇰🇿 Kazakhstan | 17 | 17 | `https://jakar.github.io/iptv/playlists/country/kz.m3u` |
+| 🇯🇵 Japan | 17 | 17 | `https://jakar.github.io/iptv/playlists/country/jp.m3u` |
 | 🇦🇫 Afghanistan | 16 | 16 | `https://jakar.github.io/iptv/playlists/country/af.m3u` |
 | 🇩🇿 Algeria | 16 | 16 | `https://jakar.github.io/iptv/playlists/country/dz.m3u` |
 | 🇧🇦 Bosnia and Herzegovina | 16 | 16 | `https://jakar.github.io/iptv/playlists/country/ba.m3u` |
@@ -232,16 +232,16 @@ One playlist per category — news, sports, movies, music and so on.
 
 | Category | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| General | 2,613 | 2,613 | `https://jakar.github.io/iptv/playlists/category/general.m3u` |
+| General | 2,612 | 2,612 | `https://jakar.github.io/iptv/playlists/category/general.m3u` |
 | News | 1,040 | 1,040 | `https://jakar.github.io/iptv/playlists/category/news.m3u` |
-| Entertainment | 849 | 849 | `https://jakar.github.io/iptv/playlists/category/entertainment.m3u` |
+| Entertainment | 851 | 851 | `https://jakar.github.io/iptv/playlists/category/entertainment.m3u` |
 | Religious | 789 | 789 | `https://jakar.github.io/iptv/playlists/category/religious.m3u` |
-| Music | 754 | 754 | `https://jakar.github.io/iptv/playlists/category/music.m3u` |
-| Movies | 661 | 661 | `https://jakar.github.io/iptv/playlists/category/movies.m3u` |
+| Music | 756 | 756 | `https://jakar.github.io/iptv/playlists/category/music.m3u` |
+| Movies | 662 | 662 | `https://jakar.github.io/iptv/playlists/category/movies.m3u` |
 | Sports | 479 | 479 | `https://jakar.github.io/iptv/playlists/category/sports.m3u` |
-| Kids | 398 | 398 | `https://jakar.github.io/iptv/playlists/category/kids.m3u` |
-| Series | 387 | 387 | `https://jakar.github.io/iptv/playlists/category/series.m3u` |
-| Documentary | 204 | 204 | `https://jakar.github.io/iptv/playlists/category/documentary.m3u` |
+| Kids | 397 | 397 | `https://jakar.github.io/iptv/playlists/category/kids.m3u` |
+| Series | 388 | 388 | `https://jakar.github.io/iptv/playlists/category/series.m3u` |
+| Documentary | 207 | 207 | `https://jakar.github.io/iptv/playlists/category/documentary.m3u` |
 | Culture | 194 | 194 | `https://jakar.github.io/iptv/playlists/category/culture.m3u` |
 | Education | 193 | 193 | `https://jakar.github.io/iptv/playlists/category/education.m3u` |
 | Legislative | 174 | 174 | `https://jakar.github.io/iptv/playlists/category/legislative.m3u` |
@@ -273,19 +273,19 @@ One playlist per broadcast language.
 
 | Language | Channels | Streams | URL |
 | --- | ---: | ---: | --- |
-| English | 2,575 | 2,575 | `https://jakar.github.io/iptv/playlists/language/eng.m3u` |
-| Spanish | 2,407 | 2,407 | `https://jakar.github.io/iptv/playlists/language/spa.m3u` |
+| English | 2,578 | 2,578 | `https://jakar.github.io/iptv/playlists/language/eng.m3u` |
+| Spanish | 2,406 | 2,406 | `https://jakar.github.io/iptv/playlists/language/spa.m3u` |
 | Russian | 522 | 522 | `https://jakar.github.io/iptv/playlists/language/rus.m3u` |
 | French | 521 | 521 | `https://jakar.github.io/iptv/playlists/language/fra.m3u` |
 | Arabic | 474 | 474 | `https://jakar.github.io/iptv/playlists/language/ara.m3u` |
-| Portuguese | 465 | 465 | `https://jakar.github.io/iptv/playlists/language/por.m3u` |
+| Portuguese | 466 | 466 | `https://jakar.github.io/iptv/playlists/language/por.m3u` |
 | Italian | 370 | 370 | `https://jakar.github.io/iptv/playlists/language/ita.m3u` |
 | Hindi | 326 | 326 | `https://jakar.github.io/iptv/playlists/language/hin.m3u` |
-| German | 306 | 306 | `https://jakar.github.io/iptv/playlists/language/deu.m3u` |
+| German | 309 | 309 | `https://jakar.github.io/iptv/playlists/language/deu.m3u` |
 | Chinese | 251 | 251 | `https://jakar.github.io/iptv/playlists/language/zho.m3u` |
-| Romanian | 245 | 245 | `https://jakar.github.io/iptv/playlists/language/ron.m3u` |
+| Romanian | 250 | 250 | `https://jakar.github.io/iptv/playlists/language/ron.m3u` |
 | Dutch | 194 | 194 | `https://jakar.github.io/iptv/playlists/language/nld.m3u` |
-| Turkish | 190 | 190 | `https://jakar.github.io/iptv/playlists/language/tur.m3u` |
+| Turkish | 191 | 191 | `https://jakar.github.io/iptv/playlists/language/tur.m3u` |
 | Persian | 177 | 177 | `https://jakar.github.io/iptv/playlists/language/fas.m3u` |
 | Hungarian | 174 | 174 | `https://jakar.github.io/iptv/playlists/language/hun.m3u` |
 | Indonesian | 142 | 142 | `https://jakar.github.io/iptv/playlists/language/ind.m3u` |
@@ -323,7 +323,7 @@ One playlist per broadcast language.
 | Marathi | 23 | 23 | `https://jakar.github.io/iptv/playlists/language/mar.m3u` |
 | Gujarati | 23 | 23 | `https://jakar.github.io/iptv/playlists/language/guj.m3u` |
 | Azerbaijani | 23 | 23 | `https://jakar.github.io/iptv/playlists/language/aze.m3u` |
-| Japanese | 22 | 22 | `https://jakar.github.io/iptv/playlists/language/jpn.m3u` |
+| Japanese | 21 | 21 | `https://jakar.github.io/iptv/playlists/language/jpn.m3u` |
 | Papiamento | 20 | 20 | `https://jakar.github.io/iptv/playlists/language/pap.m3u` |
 | Kazakh | 19 | 19 | `https://jakar.github.io/iptv/playlists/language/kaz.m3u` |
 | Burmese | 18 | 18 | `https://jakar.github.io/iptv/playlists/language/mya.m3u` |
